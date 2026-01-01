@@ -1,0 +1,11 @@
+arxiv
+PyMuPDF
+sentence-transformers
+faiss-cpu
+fastapi
+uvicorn
+numpy
+tqdm
+langchain
+langchain-community
+langchain-openai
